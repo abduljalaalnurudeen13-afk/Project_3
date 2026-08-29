@@ -13,3 +13,4 @@ The seeded administrator login is `admin@northbank.test` with password `Admin123
 New development accounts receive a $1,000 opening balance so transfers and withdrawals can be tested.
 
 This project is a development demonstration, not production banking software. Production use requires a real database, secret management, HTTPS, rate limiting, audit logging, validation hardening, monitoring, and financial/compliance controls.
+# Project-3
